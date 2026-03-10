@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="icon" href="/assets/favicon.ico">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="light-mode admin-dashboard">
+    <nav class="navbar">
+        <div class="nav-container container">
+            <a href="/" class="nav-logo">
+                <img src="/assets/logo.jpeg" alt="Logo" class="nav-logo-img admin-logo-img">
+            </a>
+            <div class="nav-actions">
+                <button id="notifications-btn" class="btn btn-secondary notifications-btn" aria-label="Notifications">Notifications <span id="header-notification-badge" class="header-notification-badge" style="display:none;">0</span></button>
+                <button id="theme-toggle" class="btn btn-secondary">Theme</button>
+                <button id="download-backup-btn" class="btn btn-secondary">Download Backup</button>
+                <button id="logout-btn" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+    </nav>
+    <main class="container admin-dashboard-container">
+        <div id="dashboard-content">
+            <!-- will be populated by JS -->
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahnaf Mujahid Anik - Portfolio</title>
+    <meta name="description" content="Computer Science Graduate | Aspiring Software Engineer from Dhaka, Bangladesh.">
+
+    <!-- SEO and Social Preview -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <meta property="og:title" content="Ahnaf Mujahid Anik - Portfolio">
+    <meta property="og:description"
+        content="Computer Science Graduate | Aspiring Software Engineer from Dhaka, Bangladesh.">
+    <!-- use a real asset for social preview so it loads when shared -->
+    <meta property="og:image" content="/assets/profile.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Performance Optimizations -->
+    <link rel="preload" as="image" href="assets/profile.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container container">
+            <a href="#hero" class="nav-logo">
+                <img src="/assets/logo.jpeg" alt="Ahnaf logo" class="nav-logo-img"
+                    onerror="this.onerror=null; this.style.display='none';">
+            </a>
+
+            <div class="nav-links-wrapper">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-bg-elements">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+            <div class="container hero-container grid-2-col">
+                <div class="hero-content reveal">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1 class="hero-name" id="hero-name">Name</h1>
+                    <h2 class="hero-headline" id="hero-headline">Headline</h2>
+                    <p class="hero-tagline" id="hero-tagline">Tagline placeholder</p>
+                    <div class="hero-cta">
+                        <a href="assets/cv.pdf" class="btn btn-primary" id="btn-cv" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Download CV
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="#" id="hero-github" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" id="hero-linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" id="hero-facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal delay-1">
+                    <img src="assets/profile.jpg" alt="Profile Photo" id="hero-photo" class="hero-img">
+                    <div class="hero-img-backdrop"></div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container reveal">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <div class="about-grid">
+                    <div class="about-image-col">
+                        <div class="about-img-container">
+                            <img src="assets/profile.jpg" alt="About Me" id="about-photo" class="about-img">
+                        </div>
+                    </div>
+                    <div class="about-text-col">
+                        <h3 class="about-subtitle" id="about-name-prefix">I am Ahnaf</h3>
+                        <p class="about-bio" id="about-bio">
+                            Bio placeholder.
+                        </p>
+                        <ul class="about-details">
+                            <li><strong>Location:</strong> <span id="about-location">Dhaka, Bangladesh</span></li>
+                            <li><strong>Email:</strong> <span id="about-email">email@example.com</span></li>
+                            <li><strong>Phone:</strong> <span id="about-phone">+880123456789</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section bg-alt">
+            <div class="container reveal">
+                <h2 class="section-title">My <span>Skills</span></h2>
+                <div class="skills-grid" id="skills-container">
+                    <!-- Javascript will populate skills here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container reveal">
+                <h2 class="section-title">Featured <span>Projects</span></h2>
+
+                <div class="project-filters" id="project-filters-container">
+                    <!-- JS will populate project filters depending on tags/categories if needed, but per request keeping it simple or all -->
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <!-- other buttons generated by JS optionally, but hardcoded in HTML as below as per original -->
+                    <button class="filter-btn" data-filter="Python">Python/ML</button>
+                    <button class="filter-btn" data-filter="Web">Web</button>
+                    <button class="filter-btn" data-filter="TBD">Others</button>
+                </div>
+
+                <div class="projects-grid" id="projects-container">
+                    <!-- JS will populate projects -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="timeline-section section bg-alt">
+            <div class="container reveal">
+                <h2 class="section-title">My <span>Education</span></h2>
+                <div class="timeline" id="education-timeline">
+                    <!-- JS will populate -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="timeline-section section">
+            <div class="container reveal">
+                <h2 class="section-title">My <span>Experience</span></h2>
+                <div class="timeline" id="experience-timeline">
+                    <!-- JS will populate -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section bg-alt">
+            <div class="container reveal">
+                <h2 class="section-title">Get In <span>Touch</span></h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's talk about everything!</h3>
+                        <p>Feel free to reach out. I'm currently open to new opportunities and exciting collaborations.
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="icon-box">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                        </path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <h4>Email</h4>
+                                    <p id="contact-email-text">example@email.com</p>
+                                    <button id="copy-email-btn" class="btn-text">Copy Email</button>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <div class="icon-box">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <h4>Phone</h4>
+                                    <p id="contact-phone-text">+00000000</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            Send Message
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                        <p class="form-status" id="form-status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="current-year"></span> <span id="footer-name">Name</span>. All rights reserved.</p>
+                <div class="footer-socials" id="footer-socials">
+                    <!-- JS will populate -->
+                </div>
+                <!-- admin login link for easy access -->
+                <p style="margin-top:.5rem;font-size:0.8rem;"><a href="/admin/login.html">Admin Login</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Result Images Modal -->
+    <div id="image-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-main-title"
+        tabindex="-1">
+        <div class="modal-content" id="modal-content" role="document">
+            <div class="modal-header">
+                <h3 id="modal-main-title" class="modal-heading">Project Results</h3>
+                <button class="close-modal" aria-label="Close modal">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Message when no images -->
+                <div id="modal-empty-state" class="modal-empty-state" style="display: none;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                    </svg>
+                    <p>No results images added yet.<br>Please add images to /assets and update via the admin panel.</p>
+                </div>
+
+                <!-- Thumbnails Grid view (shown first) -->
+                <div id="modal-grid-view" class="modal-grid-view">
+                    <!-- JS populates thumbnails -->
+                </div>
+
+                <!-- Lightbox Viewer view (shown after clicking thumbnail) -->
+                <div id="modal-lightbox-view" class="modal-lightbox-view" style="display: none;">
+                    <button class="back-to-grid" id="back-to-grid">&larr; Back to Grid</button>
+                    <div class="modal-gallery-controls">
+                        <button id="modal-prev" class="modal-nav-btn" aria-label="Previous image">&lt;</button>
+                        <div class="modal-image-container">
+                            <img id="modal-img" src="" alt="Project Result">
+                            <div id="modal-loading" class="modal-loading spinner"></div>
+                            <p id="modal-caption" class="modal-caption"></p>
+                        </div>
+                        <button id="modal-next" class="modal-nav-btn" aria-label="Next image">&gt;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Message copied!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
